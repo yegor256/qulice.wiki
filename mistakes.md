@@ -57,6 +57,23 @@ public final class Message {
 }
 ```
 
+## One-time Variables
+
+Avoid one-time variables at all cost. By one-time I mean variables that are used only once, for example:
+
+```
+final String name = "data.txt";
+return new File(name);
+```
+
+This variable is used only once and this code should be refactored to:
+
+```
+return new File("data.txt");
+```
+
+Sometime, in very rare cases, mostly because of better formatting, one-time variables may be used. But try to avoid such situations at all cost.
+
 ## Time Constants
 
 Don't calculate time with constants, like:
