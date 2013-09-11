@@ -1,6 +1,5 @@
-
 ## Composite Variable Names
-<a name="composites">
+<a name="composite-names">
 
 Avoid composite names of variables, like `timeOfDay`, `firstItem`, or `httpRequest`. I mean both class variables and in-method ones. A variable name should be long enough to avoid ambiguity in its scope of visibility, but not longer. A name should be a noun in singular or plural form, or its abbreviation, for example:
 
@@ -23,7 +22,7 @@ public final class Message {
 ```
 
 ## Time Calculations Done by Numbers
-<a name="time">
+<a name="timeunit">
 
 Don't calculate time with constants, like:
 
