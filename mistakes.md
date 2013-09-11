@@ -57,6 +57,16 @@ public final class Message {
 }
 ```
 
+In many cases, the best hint for a name of a variable you can get by reading its class name. Just write it with a small letter and you're good:
+
+```
+File file;
+User user;
+Branch branch;
+```
+
+But *never* do the same for primitive times, like `Integer number` or `String string`.
+
 ## One-time Variables
 
 Avoid one-time variables at all cost. By one-time I mean variables that are used only once, for example:
