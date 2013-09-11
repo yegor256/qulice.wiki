@@ -1,3 +1,5 @@
+This page contains most typical mistakes I see in Java code of people working with me. Qulice can't catch them for obvious reasons, that's why I created this page. Let me know if you want to see something else here, I'll be happy to add.
+
 ## Method Names
 
 Method can either return something or return `void`. If it returns something than its name should *explain what it returns*, for example:
