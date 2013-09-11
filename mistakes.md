@@ -84,6 +84,23 @@ return new File("data.txt");
 
 Sometime, in very rare cases, mostly because of better formatting, one-time variables may be used. But try to avoid such situations at all cost.
 
+## Exceptions
+
+Needless to say that you should **never** swallow exceptions, but let them bubble up as higher as possible.
+
+Never use exceptions for flow control, for example this code is wrong:
+
+```
+int size;
+try {
+  size = this.fileSize();
+} catch (IOException ex) {
+  size = 0;
+}
+```
+
+What if that `IOException` says "disk is full and the system will go down in a few seconds"? You will still assume that the size of the file is zero and move on?
+
 ## Time Constants
 
 Don't calculate time with constants, like:
