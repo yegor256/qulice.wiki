@@ -2,7 +2,7 @@
 
 Method can either return something or return `void`. If it returns something than its name should *explain what it returns*, for example:
 
-```
+```java
 boolean isValid(String name);
 String content();
 int ageOf(File file);
@@ -10,7 +10,7 @@ int ageOf(File file);
 
 If it returns `void` than its name should *explain what it does*, for example:
 
-```
+```java
 void save(File file);
 void process(Work work);
 void append(File file, String line);
@@ -22,7 +22,7 @@ There is only one exception to the rule just explained - test methods for JUnit.
 
 Method names in JUnit tests should be created as English sentences without spaces. It's easier to explain by example:
 
-```
+```java
 /**
  * HttpRequest can return its content in Unicode.
  * @throws Exception If test fails
@@ -39,7 +39,7 @@ It's a good practice to always declare test methods as throwing `Exception`.
 
 Avoid composite names of variables, like `timeOfDay`, `firstItem`, or `httpRequest`. I mean both class variables and in-method ones. A variable name should be long enough to avoid ambiguity in its scope of visibility, but not longer. A name should be a noun in singular or plural form, or its abbreviation, for example:
 
-```
+```java
 final List<String> names;
 void sendThroughProxy(File file, Protocol proto);
 private File content;
@@ -48,7 +48,7 @@ public HttpRequest request;
 
 Sometimes you may have collisions between constructor parameters and in-class properties, when your constructor is saving incoming data into an instantiated object. In this case I recommend to use abbreviate by removing vowels, for example
 
-```
+```java
 public final class Message {
   private String recipient;
   public Message(final String rcpt) {
@@ -59,7 +59,7 @@ public final class Message {
 
 In many cases, the best hint for a name of a variable you can get by reading its class name. Just write it with a small letter and you're good:
 
-```
+```java
 File file;
 User user;
 Branch branch;
@@ -71,14 +71,14 @@ But *never* do the same for primitive types, like `Integer number` or `String st
 
 Avoid one-time variables at all cost. By one-time I mean variables that are used only once, for example:
 
-```
+```java
 final String name = "data.txt";
 return new File(name);
 ```
 
 This variable is used only once and this code should be refactored to:
 
-```
+```java
 return new File("data.txt");
 ```
 
@@ -90,7 +90,7 @@ Needless to say that you should **never** swallow exceptions, but let them bubbl
 
 Never use exceptions for flow control, for example this code is wrong:
 
-```
+```java
 int size;
 try {
   size = this.fileSize();
@@ -105,13 +105,13 @@ What if that `IOException` says "disk is full and the system will go down in a f
 
 Don't calculate time with constants, like:
 
-```
+```java
 final long millis = min * 60 * 1000;
 ```
 
 Instead, use [`TimeUnit`](http://docs.oracle.com/javase/7/docs/api/java/util/concurrent/TimeUnit.html):
 
-```
+```java
 final long millis = TimeUnit.MINUTES.toMillis(2);
 final long sec = TimeUnit.HOURS.toMinutes(1);
 ```
@@ -122,7 +122,7 @@ Don't forget to use `@ToString` and `@EqualsAndHashCode` annotations from [Lombo
 
 But don't forget to specify a list of private properties for `@EqualsAndHashCode`, for example:
 
-```
+```java
 @ToString
 @EqualsAndHashCode(of = { "name", "age" })
 public final class User {
