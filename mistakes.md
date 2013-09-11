@@ -65,7 +65,7 @@ User user;
 Branch branch;
 ```
 
-But *never* do the same for primitive times, like `Integer number` or `String string`.
+But *never* do the same for primitive types, like `Integer number` or `String string`.
 
 ## One-time Variables
 
