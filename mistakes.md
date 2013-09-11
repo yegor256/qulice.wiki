@@ -1,3 +1,40 @@
+## Method Names
+
+Method can either return something or return `void`. If it returns something than its name should *explain what it returns*, for example:
+
+```
+boolean isValid(String name);
+String content();
+int ageOf(File file);
+```
+
+If it returns `void` than its name should *explain what it does*, for example:
+
+```
+void save(File file);
+void process(Work work);
+void append(File file, String line);
+```
+
+There is only one exception to the rule just explained - test methods for JUnit. They are explained below.
+
+## Test Method Names
+
+Method names in JUnit tests should be created as English sentences without spaces. It's easier to explain by example:
+
+```
+/**
+ * HttpRequest can return its content in Unicode.
+ * @throws Exception If test fails
+ */
+public void returnsItsContentInUnicode() throws Exception {
+}
+```
+
+It's important to start your JavaDoc first sentence with the name of the class you're testing followed by `can`. So, your first and the only sentence will always sound like "somebody _can_ do something". Method name will say exactly the same, but without the subject. If I add a subject at the beginning of the method name I should get a complete English sentence, as in example above: "HttpRequest returns its content in unicode".
+
+It's a good practice to always declare test methods as throwing `Exception`.
+
 ## Composite Variable Names
 
 Avoid composite names of variables, like `timeOfDay`, `firstItem`, or `httpRequest`. I mean both class variables and in-method ones. A variable name should be long enough to avoid ambiguity in its scope of visibility, but not longer. A name should be a noun in singular or plural form, or its abbreviation, for example:
