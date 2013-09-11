@@ -35,7 +35,7 @@ It's important to start your JavaDoc first sentence with the name of the class y
 
 It's a good practice to always declare test methods as throwing `Exception`.
 
-## Composite Variable Names
+## Variable Names
 
 Avoid composite names of variables, like `timeOfDay`, `firstItem`, or `httpRequest`. I mean both class variables and in-method ones. A variable name should be long enough to avoid ambiguity in its scope of visibility, but not longer. A name should be a noun in singular or plural form, or its abbreviation, for example:
 
