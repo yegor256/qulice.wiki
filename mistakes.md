@@ -134,3 +134,39 @@ public final class User {
   private final transient long age;
 }
 ```
+
+## Indentation
+
+Main simple rule is that a bracket should either end a line or be closed on the same line (reverse rule applies to a closing bracket). For example, this is not correct, because the first bracket is not closed on the same line and there are symbols after it. The second bracket is also in trouble, because there are symbols in front of it and it is not opened at the same line:
+
+```
+final File file = new File(directory,
+  "file.txt");
+```
+
+Correct indentation should look like:
+
+```
+StringUtils.join(
+  Arrays.asList(
+    "first line",
+    "second line",
+    StringUtils.join(
+      Arrays.asList("a", "b")
+    )
+  ),
+  "separator"
+);
+```
+
+The second important rule says that you should put as much as possible on one line, within the limit of 80 characters. The example above is not valid, since it can be compacted:
+
+```
+StringUtils.join(
+  Arrays.asList(
+    "first line", "second line",
+    StringUtils.join(Arrays.asList("a", "b"))
+  ), 
+  "separator"
+);
+```
