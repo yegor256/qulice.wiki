@@ -35,6 +35,8 @@ public void returnsItsContentInUnicode() throws Exception {
 
 It's important to start your JavaDoc first sentence with the name of the class you're testing followed by `can`. So, your first and the only sentence will always sound like "somebody _can_ do something". Method name will say exactly the same, but without the subject. If I add a subject at the beginning of the method name I should get a complete English sentence, as in example above: "HttpRequest returns its content in unicode".
 
+Pay attention that test method doesn't start with `can`. Only JavaDoc comment starts so. Method name doesn't need starts with a verb.
+
 It's a good practice to always declare test methods as throwing `Exception`.
 
 ## Variable Names
