@@ -90,7 +90,7 @@ Sometime, in very rare cases, mostly because of better formatting, one-time vari
 
 ## Exceptions
 
-Needless to say that you should **never** swallow exceptions, but let them bubble up as higher as possible.
+Needless to say that you should **never** swallow exceptions, but let them bubble up as high as possible.
 
 Never use exceptions for flow control, for example this code is wrong:
 
@@ -103,7 +103,7 @@ try {
 }
 ```
 
-What if that `IOException` says "disk is full and the system will go down in a few seconds"? You will still assume that the size of the file is zero and move on?
+Seriously, what if that `IOException` says "disk is full"? You will still assume that the size of the file is zero and move on?
 
 ## Time Constants
 
