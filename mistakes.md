@@ -75,6 +75,22 @@ Branch branch;
 
 But *never* do the same for primitive types, like `Integer number` or `String string`.
 
+## Constructors
+
+Without exceptions, there should be only _one_ constructor that stores data into object variables. All other constructors should call this one with different arguments. For example:
+
+```java
+public class Server {
+  private final String address;
+  public Server(String uri) {
+    this.address = uri;
+  }
+  public Server(URI uri) {
+    this(uri.toString());
+  }
+}
+```
+
 ## One-time Variables
 
 Avoid one-time variables at all cost. By one-time I mean variables that are used only once, for example:
