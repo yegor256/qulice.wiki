@@ -6,7 +6,7 @@ Read this short ["What is an Object?"](https://github.com/yegor256/d29/wiki/What
 
 ## Method Names
 
-Method can either return something or return `void`. If it returns something than its name should *explain what it returns*, for example:
+Method can either return something or return `void`. If it returns something than its name should *explain what it returns*, for example (don't use `get` prefix ever):
 
 ```java
 boolean isValid(String name);
