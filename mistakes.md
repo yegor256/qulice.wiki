@@ -4,6 +4,8 @@ This page contains most typical mistakes I see in Java code of people working wi
 
 Read this short ["What is an Object?"](https://github.com/yegor256/d29/wiki/What-is-an-Object%3F) article. Your class should be an abstraction of a real life entity. No "validators", "controllers", "managers", etc. If your class name ends with an "-er" - it's a bad design.
 
+And, of course, utility classes are anti-patterns, like that [`StringUtils`](http://commons.apache.org/proper/commons-lang/javadocs/api-2.6/org/apache/commons/lang/StringUtils.html), [`FileUtils`](http://commons.apache.org/proper/commons-io/apidocs/org/apache/commons/io/FileUtils.html), and [`IOUtils`](http://commons.apache.org/proper/commons-io/apidocs/org/apache/commons/io/IOUtils.html) from Apache. They are perfect examples of a terrible design.
+
 ## Method Names
 
 Method can either return something or return `void`. If it returns something than its name should *explain what it returns*, for example (don't use `get` prefix ever):
