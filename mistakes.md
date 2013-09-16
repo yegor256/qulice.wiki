@@ -54,7 +54,7 @@ private File content;
 public HttpRequest request;
 ```
 
-Sometimes you may have collisions between constructor parameters and in-class properties, when your constructor is saving incoming data into an instantiated object. In this case I recommend to use abbreviate by removing vowels, for example
+Sometimes you may have collisions between constructor parameters and in-class properties, when your constructor is saving incoming data into an instantiated object. In this case I recommend to use abbreviate by removing vowels (see how [USPS abbreviates street names](https://www.usps.com/send/official-abbreviations.htm)), for example:
 
 ```java
 public final class Message {
