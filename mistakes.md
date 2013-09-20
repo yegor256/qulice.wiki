@@ -6,7 +6,7 @@ Read this short ["What is an Object?"](https://github.com/yegor256/d29/wiki/What
 
 And, of course, utility classes are anti-patterns, like that [`StringUtils`](http://commons.apache.org/proper/commons-lang/javadocs/api-2.6/org/apache/commons/lang/StringUtils.html), [`FileUtils`](http://commons.apache.org/proper/commons-io/apidocs/org/apache/commons/io/FileUtils.html), and [`IOUtils`](http://commons.apache.org/proper/commons-io/apidocs/org/apache/commons/io/IOUtils.html) from Apache. They are perfect examples of a terrible design.
 
-Of course, never add suffixes or prefixes to distinguish between interfaces and classes. All these names are terribly wrong: `IRecord` or `RecordInterface` [see](http://c2.com/cgi/wiki?DontDistinguishBetweenClassesAndInterfaces).
+Of course, never add suffixes or prefixes to distinguish between interfaces and classes. All these names are terribly wrong: `IRecord` or `RecordInterface`[†](http://c2.com/cgi/wiki?DontDistinguishBetweenClassesAndInterfaces).
 
 ## Method Names
 
