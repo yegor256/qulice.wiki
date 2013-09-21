@@ -127,7 +127,7 @@ Sometime, in very rare cases, mostly because of better formatting, one-time vari
 
 ## Exceptions
 
-Needless to say that you should **never** swallow exceptions, but let them bubble up as high as possible.
+Needless to say that you should **never** swallow exceptions, but let them bubble up as high as possible. Private methods should always let checked exceptions go out.
 
 Never use exceptions for flow control, for example this code is wrong:
 
