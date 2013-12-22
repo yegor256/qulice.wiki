@@ -86,7 +86,7 @@ Branch branch;
 
 But *never* do the same for primitive types, like `Integer number` or `String string`.
 
-You can also you an adjective, when there are more than one variable of different characteristics, for example:
+You can also use an adjective, when there are more than one variable of different characteristics, for example:
 
 ```
 String contact(String left, String right);
