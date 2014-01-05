@@ -207,3 +207,16 @@ StringUtils.join(
   "separator"
 );
 ```
+
+## Redundant Constants
+
+Class constants should be used when you want to share some information between class methods, and this information is a characteristic (!) of your class. Don't use constants as a replacement of string or numeric literals - very bad practice that leads to code pollution. Constant (as any object in OOP) should have a meaning in a real world. What meaning does this constant has in a real world:
+
+```java
+class Document {
+  private static final String D_LETTER = "D"; // bad practice
+  private static final String EXTENSION = ".doc"; // good practice
+}
+```
+
+Another typical mistake is to use constants in unit tests in order to avoid duplicate string/numeric literals in test methods. Don't do this! Every test method should work with its own set of input values. Use new texts and numbers in every new test method. They are independent, so why do they have to share same input constants?
