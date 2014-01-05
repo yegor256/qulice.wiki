@@ -210,7 +210,7 @@ StringUtils.join(
 
 ## Redundant Constants
 
-Class constants should be used when you want to share some information between class methods, and this information is a characteristic (!) of your class. Don't use constants as a replacement of string or numeric literals - very bad practice that leads to code pollution. Constant (as any object in OOP) should have a meaning in a real world. What meaning does this constant has in a real world:
+Class constants should be used when you want to share some information between class methods, and this information is a characteristic (!) of your class. Don't use constants as a replacement of string or numeric literals - very bad practice that leads to code pollution. Constant (as any object in OOP) should have a meaning in a real world. What meaning do these constants have in the real world:
 
 ```java
 class Document {
