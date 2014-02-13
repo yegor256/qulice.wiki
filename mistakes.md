@@ -220,3 +220,15 @@ class Document {
 ```
 
 Another typical mistake is to use constants in unit tests in order to avoid duplicate string/numeric literals in test methods. Don't do this! Every test method should work with its own set of input values. Use new texts and numbers in every new test method. They are independent, so why do they have to share same input constants?
+
+## Test Data Coupling
+
+This is an example of [data coupling](http://en.wikipedia.org/wiki/Coupling_%28computer_programming%29) in a test method:
+
+```java
+User user = new User("Jeff");
+// maybe some other code here
+MatcherAssert.assertThat(user.name(), Matchers.equalTo("Jeff"));
+```
+
+On the last line we couple `"Jeff"` with the same string literal from the first line. If, a few months later, someone wants to change the value on the third line he/she has to spend extra time finding where else this `"Jeff"` is used in the same method. To avoid this data coupling you should introduce a variable.
