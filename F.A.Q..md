@@ -1,0 +1,1 @@
+The list of Qulice violations and recommendations on how to fix them:
